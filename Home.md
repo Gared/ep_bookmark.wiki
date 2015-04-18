@@ -2,7 +2,7 @@
 ## Description
 This plugin adds the possibility to all pad users to store a list of bookmarks of their pads in the browser's [local storage](http://de.wikipedia.org/wiki/Web_Storage).
 
-![Etherpad plugin ep_bookmark](http://www.stefans-entwicklerecke.de/wp-content/uploads/2015/01/screenshot_ep_bookmark.png)
+![Etherpad plugin ep_bookmark](http://www.stefans-entwicklerecke.de/wp-content/uploads/2015/03/screenshot_ep_bookmark.png)
 ## Features
 You can manually add the actual pad to the list of your bookmarks or click the option to automatically do that each time you'll enter a pad.
 
